@@ -1,0 +1,3 @@
+# Neoline
+
+NEOLINE has developed Neoliner Origin, the first industrial‑scale wind‑powered cargo vessel which operate a regular monthly service between Saint Nazaire, Zeebrugge, Saint-Pierre & Miquelon, Baltimore (USA) & Halifax (CAN).
